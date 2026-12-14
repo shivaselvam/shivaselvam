@@ -127,8 +127,8 @@ Mobile-controlled smart home system
 - 📧 Email: psivaselvam2@gmail.com
 - 📞 Phone: +91-8893872400
 - 💼 LinkedIn: [sivaselvam-p-976097192](https://www.linkedin.com/in/sivaselvam-p-976097192/)
-- 🌍 Open to work: **UAE | Qatar | Dubai | Doha**
+- 🌍 Open to work: **Chennai**
 
 ---
 
-*⚡ Currently seeking IoT & Embedded Systems Engineer roles in UAE/Qatar*
+*⚡ Currently seeking Robotics, IoT & Embedded Systems Engineer roles in Chennai*
